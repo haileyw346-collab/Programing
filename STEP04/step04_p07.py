@@ -5,10 +5,10 @@
 
 total = 0
 
-num = int(input("Enter a umber (0 to stop): "))
+num = int(input("Enter a number (0 to stop): "))
 
 while num != 0:
     total = total + num
-    num = int(input("Enter a umber (0 to stop): "))
+    num = int(input("Enter a number (0 to stop): "))
 
 print(f"The total is {total}")
