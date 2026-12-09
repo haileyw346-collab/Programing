@@ -35,7 +35,7 @@ def main():
 
     print("\n--- Step Report ---")
     print(f"Total Steps:   {total}")
-    print(f"Average:       {average}")
+    print(f"Average:       {average:.1f}")
     print(f"Best day:      day {best[1]} ({best[0]} steps)")
     print(f"Goal reached:  {goal} of {len(steps)} days")
     print(f"Sorted:        {sorted(steps)}")
